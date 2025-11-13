@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="_03_Login.Protegida"
+             Title="Protegida">
+    
+    <VerticalStackLayout VerticalOptions="Center"
+                         Padding="10"
+                         Spacing="10">
+        <Frame>
+            <VerticalStackLayout>
+                <Label 
+                    Text="Área Protegida"        
+                    HorizontalTextAlignment="Center"
+                    FontAttributes="Bold"
+                    FontSize="Large"/>
+
+                <Label 
+                    x:Name="lblMensagem"                    
+                    HorizontalTextAlignment="Center"
+                    FontSize="Medium"/>
+
+                <Button 
+                    Text="Sair" 
+                    Clicked="Button_Clicked"
+                    HorizontalOptions="Center"/>
+                
+                
+            </VerticalStackLayout>
+        </Frame>
+        
+        
+    </VerticalStackLayout>
+    
+</ContentPage>
